@@ -1,133 +1,397 @@
-# Privacy Policy
+SPIRAL BREATH+ Privacy Policy
+=============================
 
-**Effective date: June 4, 2026**
+Originally effective: June 15, 2026
 
-This policy describes what data Spiral Breath+ collects, how that data is used, and what choices you have. The short version: we built Spiral Breath+ to keep your practice private. Almost nothing leaves your phone.
+Last updated: November 26, 2026
 
----
+Your practice belongs to you.
+-----------------------------
 
-## In one paragraph
+SPIRAL BREATH+ is a breathwork, meditation and manifestation app designed to support your personal practice through conscious breathing, intention-setting, sacred geometry and reflection.
 
-Spiral Breath+ is a local-first app. Your breath sessions, sigils, journeys, custom presets, and Breath Map all live in storage on your device. We do not run analytics SDKs. We do not track you across apps or websites. We do not have user accounts or servers that hold your data. The app uses your microphone during a session to detect inhale and exhale — that audio is processed in memory only and is never recorded, stored, or transmitted. The only third party we work with for any user data is Apple, who handles your subscription billing and downloads through the App Store.
+We believe your personal practice should remain personal. SPIRAL BREATH+ is built around a local-first architecture, keeping your practice history, intentions, affirmations, sigils and reflections on your device.
 
----
+We use limited product analytics to understand how the app is working. Apple provides subscription and App Store services. You may also choose to share your practice with others or with external services.
 
-## What information we collect
+This policy explains what information is stored, what information leaves your device, how that information is used and the choices available to you.
 
-### On-device data (never leaves your phone unless you choose to share it)
+1. Information stored on your device
+------------------------------------
 
-When you use Spiral Breath+, the app stores the following in your device's local app storage:
+SPIRAL BREATH+ stores information locally so that your practice can develop over time.
 
-- **Breath session entries** — timestamp, preset used, cycle count, phase durations, coherence score, generated sigil parameters, and any affirmation text you typed during the session
-- **Journey progress** — which journeys you've started, days completed, session timestamps
-- **Custom presets and custom journeys** — anything you create or save
-- **Settings** — preferences for voice, audio tones, notifications, durations
-- **Discovered states and milestones** — achievements you've earned through repeated practice
-- **Lifetime statistics** — total sessions, total minutes practiced, share cards generated
+This may include:
 
-This data is stored in iOS local storage (AsyncStorage). It does not transmit to us. If you delete the app, this data is removed with it. If you reinstall later, you start fresh.
+  - Breath session history, including breathing patterns, session durations, cycle counts, timing and coherence measurements.
+  - Intentions, affirmations, feelings, journal entries and personal reflections.
+  - Generated sigils, Breath Map information and practice history.
+  - Custom breathing exercises and journeys you create.
+  - Journey progress and completed practice milestones.
+  - Discovered states, lifetime statistics and weekly practice summaries.
+  - Preferences for voice guidance, sound, frequencies, haptics and other application settings.
 
-### Microphone use (live processing only)
+We do not operate a user account system or a cloud backend that stores your complete personal practice.
 
-When you start a breath session, the app accesses your device microphone to detect when you are inhaling and exhaling. This is how Breath Lock scoring works — the app meets your actual breath rhythm. The audio is:
+Your practice records are maintained in the application's local storage, subject to the limited analytics disclosures below and any sharing or exporting you choose to initiate.
 
-- Processed entirely in memory in real time
-- **Never recorded to disk**
-- **Never transmitted** to us or any third party
-- **Never used for speech recognition** or identification of any kind
+2. Product analytics
+--------------------
 
-When the session ends, the microphone stream closes. No audio file is created.
+SPIRAL BREATH+ uses Aptabase, a privacy-focused analytics provider, to understand application usage and help us maintain and improve the experience.
 
-### Apple App Store data (handled by Apple)
+We use six types of analytics events:
 
-When you purchase Spiral Breath+ or start a subscription, Apple handles payment processing. We never see your credit card number, billing address, or Apple ID. Apple provides us with anonymous, aggregate information about subscriptions through App Store Connect — for example, how many users subscribed in a given week — but we do not receive personally identifying purchase data.
+  - Onboarding completed.
+  - Breath session started.
+  - Breath session completed.
+  - Journey started.
+  - Share card shared.
+  - Subscription started.
 
-### Crash reports
+These events help us understand whether application features are functioning and how they are being used.
 
-Apple's standard crash reporting (built into iOS) may send crash diagnostics to Apple if you have opted in at the OS level. We can view aggregated, anonymized crash reports in App Store Connect to fix bugs. We do not deploy a third-party crash reporter at this time.
+Version 1.0.1 analytics behavior
 
-### Optional outreach (if you contact us)
+Version 1.0.1, build 44, uses an earlier analytics implementation.
 
-If you email us at support@spiralbreath.app — through a Report Bug, Suggest Improvement, or Contact Support link inside the app — we receive your message, your email address, and any device information you choose to include. We use that information only to respond to you.
+Depending on the event, analytics properties may include:
 
----
+  - Breathing preset or exercise name.
+  - Where a session was started.
+  - Session duration and cycle count.
+  - Coherence classification.
+  - Journey identifier and journey length.
+  - Whether Plus access is active.
+  - Subscription product, purchase prompt and trial information.
 
-## What we do not collect
+For custom breathing exercises, the exercise name may include text entered by you. Custom journey identifiers may also be transmitted.
 
-To be explicit, we do not collect:
+We recommend avoiding personal or sensitive information in custom exercise names when using this version.
 
-- Your name, email, phone number, or any contact details, unless you email us
-- Your real-world location, GPS, or IP-based location
-- Your contacts, calendar, photos, or files outside the app
-- Your activity in other apps or on the web
-- Your identifying device advertising identifier (IDFA)
-- Any behavioral profile, advertising profile, or marketing segmentation
-- Biometric data, health data, or HealthKit data (Spiral Breath+ does not integrate with Apple Health)
-- Any audio recording, ever
+Dedicated intention, affirmation, journal and reflection text fields are not included in these analytics events. Breath audio is not transmitted.
 
-We do not sell, rent, share, or transfer your personal information to third parties. We do not have third parties to share it with.
+Enhanced privacy protections in version 1.0.2
 
----
+Beginning with the release of version 1.0.2, SPIRAL BREATH+ introduces a more restrictive analytics system.
 
-## How information is used
+The six event types remain, but their permitted properties are limited to the following:
 
-The on-device data is used to:
+  Event | Permitted properties
+  Onboarding completed | None
+  Session started | Session starting source and Plus access status
+  Session completed | Rounded duration, coherence classification, cycle count and Plus access status
+  Journey started | Built-in journey identifier, journey length and Plus access status
+  Share card shared | Coherence classification, built-in journey identifier and Plus access status
+  Subscription started | Subscription product, purchase prompt and trial information
 
-- Show you your own practice history, Breath Map, sigil archive, statistics, and journey progress
-- Generate new sigils from your session inputs
-- Personalize the experience (your settings, your custom content)
-- Reflect on your own practice through the AI Reflection feature, if you choose to use it
+The enhanced analytics system excludes:
 
-The AI Reflection feature is opt-in and requires your own Anthropic API key, stored on-device. When you use AI Reflection, your last 20 session summaries are sent to Anthropic's Claude API with your key. We do not see those requests. We do not log them. Anthropic's privacy policy applies to that interaction.
+  - Preset and exercise names.
+  - User-authored custom exercise names.
+  - Custom journey identifiers.
+  - Intentions and affirmations.
+  - Journal entries and reflections.
+  - Breath audio.
+  - Other properties outside the permitted event definitions.
 
-If you do not use AI Reflection, no data leaves your device through that feature.
+These protections apply when you install version 1.0.2 or a subsequent version that maintains these restrictions.
 
----
+Updating the application does not necessarily remove analytics information previously transmitted by an earlier version.
 
-## QR code sharing
+3. Analytics identifiers and technical information
+--------------------------------------------------
 
-Spiral Breath+ lets you generate and scan QR codes containing breath exercise definitions. When you generate a QR code for an exercise, the encoded data is the exercise definition only — preset name, breath pattern, tone, affirmations — and is shared peer-to-peer through whatever channel you choose (Messages, email, AirDrop, social). It does not transit our servers. When you scan a QR code, the data is imported directly into your app's local storage.
+The Aptabase software library adds certain technical information to analytics events.
 
----
+This includes:
 
-## Your choices
+  - A short-lived analytics session identifier.
+  - The time an analytics event occurred.
+  - Operating system and version.
+  - Application version and build number.
+  - Analytics library version.
+  - A locale value supplied by the library.
+  - A debug-status indicator.
 
-- **Microphone access** — You can revoke microphone permission at any time through iOS Settings → Privacy & Security → Microphone → Spiral Breath. Without microphone access, the live breath detection feature won't function, but the rest of the app continues to work.
-- **Delete your data** — Deleting the app from your iPhone removes all locally stored data. There is no separate "delete account" because there is no account.
-- **Manage your subscription** — Through iOS Settings → Apple ID → Subscriptions, or through a link inside the app. Apple manages subscription billing; we cannot process refunds or cancellations directly. Refund requests go through Apple's standard refund process.
-- **Stop using AI Reflection** — Remove your Anthropic API key from the in-app settings at any time. No further requests will be made.
+Analytics event timestamps are distinct from the complete practice-session records stored on your device.
 
----
+According to Aptabase's published documentation, its analytics system also uses a pseudonymous hash that rotates daily and is specific to the application. This is not a persistent advertising, device or account identifier carried across applications or days.
 
-## Children's privacy
+We describe these analytics as pseudonymous rather than anonymous. We do not claim that the presence of a rotating identifier makes information impossible to associate or link.
 
-Spiral Breath+ is not directed at children under 13 and we do not knowingly collect data from children under 13. The App Store age rating for Spiral Breath+ is 17+. If you believe a child under 13 has been using the app, please contact us at support@spiralbreath.app and any data associated with them (which would be local-device data only) can be addressed.
+SPIRAL BREATH+ does not use advertising identifiers, advertising SDKs or cross-company advertising tracking.
 
----
+You can learn more about Aptabase's privacy practices at:
 
-## International users
+https://aptabase.com/docs/apple-app-privacy
 
-Spiral Breath+ is available worldwide through the Apple App Store. Because all session data lives on your device, no international data transfer occurs through us. For California residents (CCPA) and residents of the European Economic Area, United Kingdom, and Switzerland (GDPR), your rights of access, correction, and deletion are satisfied by the architecture itself — your data is in your possession and not in ours. If you have any privacy request you'd like us to address, contact us at support@spiralbreath.app.
+4. Approximate location information
+-----------------------------------
 
----
+Aptabase derives approximate geographic information, specifically country and region, from the IP address associated with an analytics request.
 
-## Security
+According to Aptabase's published documentation, the IP address itself is not stored by its analytics service.
 
-Local data is stored using iOS's standard application storage, which is sandboxed to the app and protected by your device's security model. We do not transmit user data to servers, which removes the most common class of data breach risk.
+The resulting country and region information is used for product analytics.
 
----
+SPIRAL BREATH+ does not request GPS access or location permission. The application does not directly read your device's geographic location.
 
-## Changes to this policy
+Approximate location information derived by our analytics provider is different from precise location information obtained through your device's location services.
 
-If we ever update this policy, we will update the effective date at the top and announce the change inside the app on next launch. Material changes will be summarized in plain language so you can decide whether you want to continue using the app.
+5. Microphone use
+-----------------
 
----
+SPIRAL BREATH+ uses your device's microphone during breathing sessions to measure breath volume and support live breathing feedback.
 
-## Contact
+Microphone processing takes place on your device.
 
-For any privacy question or request:
+To obtain the measurements required for this functionality, the application briefly records audio to a temporary file in its private application storage.
 
-**support@spiralbreath.app**
+The application is designed to delete temporary recording files during normal recording and session cleanup.
 
-Spiral Breath+
-United States
+However, if the application is force-quit, crashes, is interrupted or experiences a recorder failure, a temporary audio file may remain in the application's private cache until it is removed by the operating system or subsequent application cleanup.
+
+Breath audio is not uploaded to our servers, Aptabase or an external AI service.
+
+The microphone is not used for speech recognition, voice identification or advertising.
+
+You can revoke microphone permission at any time through your device's privacy settings. Features that depend on live breath detection may be unavailable without microphone access.
+
+6. Camera and Photos library
+----------------------------
+
+Camera access
+
+SPIRAL BREATH+ uses the camera to scan compatible QR codes containing breathing exercise definitions.
+
+Camera access is used for this scanning functionality rather than for recording or uploading photographs or video.
+
+Photos library access
+
+When you choose to save a share card to Photos, SPIRAL BREATH+ writes the selected image to your device's Photos library.
+
+You may then choose to share that image through other applications or services.
+
+The application does not routinely scan or collect your photo library.
+
+You can manage camera and Photos permissions through your device's privacy settings.
+
+7. Reflect and personal insights
+--------------------------------
+
+The Reflect feature uses information stored on your device to provide practice summaries, reflection prompts and weekly insights.
+
+These reflections are generated locally.
+
+The application does not automatically transmit your reflection entries or practice summaries to an external AI service for this functionality.
+
+Your personal reflections remain part of your local practice unless you choose to share or export them.
+
+8. Architect sharing and external services
+------------------------------------------
+
+SPIRAL BREATH+ supports optional sharing with external Architect services, including Gaia and Orion, through user-initiated sharing features.
+
+When you choose to share a session or reflection, the relevant content may be prepared for export through the iOS Share Sheet or another available user-controlled sharing method.
+
+Depending on what you choose to share, this content may include breathing session information, intentions, affirmations, reflections or other practice details.
+
+You decide whether to share this information and which destination receives it.
+
+Destinations may include messaging applications, email, external AI services or other applications you select.
+
+SPIRAL BREATH+ does not automatically send your personal practice to these external services.
+
+Once you share information with another service, its handling, storage and use are governed by that service's own privacy practices.
+
+We encourage you to review shared content and the destination's privacy policy before sending personal or sensitive information.
+
+9. QR codes, sigils and sharing
+-------------------------------
+
+SPIRAL BREATH+ allows you to generate and share sigils, share cards and compatible QR codes.
+
+QR codes may contain breathing exercise definitions, including exercise names, breathing patterns, sound settings and affirmations.
+
+When you choose to share a QR code, sigil or other practice content, that information is sent through the sharing method you select.
+
+When you scan a compatible QR code, the exercise definition can be imported into your application's local storage.
+
+Shared images and QR codes may contain personal information you have chosen to include. Anyone receiving that content may be able to view, retain or redistribute it.
+
+Please review the information you are sharing before sending or publishing it.
+
+10. Network connections and service providers
+---------------------------------------------
+
+SPIRAL BREATH+ uses network connections for limited application services.
+
+These include:
+
+Aptabase: Product analytics, technical event information and approximate country and region information, as described above.
+
+Apple: App Store services, subscription purchases, restoration, connectivity checks and related application functionality.
+
+Connections to these services may disclose ordinary network information, including the IP address associated with the connection.
+
+When you voluntarily share or export information, the destination and handling of that information depend on the application or service you select.
+
+We do not sell personal information or use application data for targeted advertising.
+
+11. Subscriptions and payment processing
+----------------------------------------
+
+Subscriptions to SPIRAL BREATH+ are processed through Apple's App Store.
+
+Apple handles payment processing, subscription billing, renewals and applicable introductory offers.
+
+We do not directly receive your credit card number or Apple ID credentials.
+
+The application receives subscription-related information necessary to support purchases, restore purchases and determine access to subscription features.
+
+Apple may also provide subscription and sales reporting through App Store Connect.
+
+You can manage or cancel your subscription through your Apple account's subscription settings.
+
+Refund requests are handled through Apple's applicable refund procedures.
+
+Apple's privacy practices apply to information processed through its services:
+
+https://www.apple.com/legal/privacy/
+
+12. Diagnostics and crash reporting
+-----------------------------------
+
+Apple's operating system may collect and process diagnostic or crash information according to your device settings and Apple's privacy practices.
+
+Such information may be made available to us through Apple's developer reporting services to help identify and resolve application problems.
+
+SPIRAL BREATH+ does not use a separate third-party crash-reporting SDK.
+
+13. Support communications
+--------------------------
+
+If you contact us by email, submit a bug report or otherwise request assistance, we may receive:
+
+  - Your email address.
+  - The contents of your message.
+  - Screenshots, attachments or other information you choose to provide.
+  - Device or application information you voluntarily include.
+
+We use this information to respond to your request, provide support and investigate reported issues.
+
+Please avoid including sensitive personal information unless it is necessary for your request.
+
+14. Data retention and deletion
+-------------------------------
+
+Information stored on your device
+
+Your locally stored practice information remains on your device until it is removed through available application or device controls.
+
+Deleting the application ordinarily removes its local application storage.
+
+Information previously exported, saved to Photos, shared with other services or included in device backups may remain outside the application's local storage.
+
+Certain system-managed information, including subscription records and information maintained through Apple's secure storage services, may be handled separately from ordinary application storage.
+
+Deleting the application does not automatically cancel an Apple subscription.
+
+Analytics information
+
+Analytics information previously transmitted to Aptabase is maintained separately from your device's local practice records.
+
+Deleting SPIRAL BREATH+ does not automatically delete information already transmitted to an analytics provider.
+
+We do not currently specify a verified fixed retention period for Aptabase analytics information or guarantee that individual pseudonymous analytics records can be identified and deleted.
+
+If you have questions or wish to request assistance concerning analytics information, please contact us using the address below.
+
+Support information
+
+Information you voluntarily provide through support communications may be retained as needed to respond to your request, maintain relevant support records and meet applicable obligations.
+
+15. Your privacy choices and rights
+-----------------------------------
+
+You can manage your privacy by:
+
+  - Controlling microphone, camera and Photos permissions through your device settings.
+  - Choosing whether to share or export personal practice information.
+  - Managing your locally stored practice information through available application and device controls.
+  - Managing subscriptions through your Apple account.
+  - Installing application updates that introduce enhanced privacy protections.
+  - Contacting us with privacy questions or requests.
+
+Depending on where you live and the applicable law, you may have rights concerning access to, correction of, deletion of or restrictions on the processing of personal information.
+
+We will consider privacy requests in accordance with applicable requirements and the information reasonably available to us.
+
+Because we do not operate a user account system and our analytics use pseudonymous identifiers, our ability to identify particular analytics records may be limited.
+
+To submit a privacy request, contact:
+
+support@spiralbreath.app
+
+16. International users
+-----------------------
+
+SPIRAL BREATH+ may be available through the Apple App Store in multiple countries and regions.
+
+Your personal practice is primarily maintained on your device.
+
+Information processed through analytics providers, Apple services, support communications or external sharing destinations may be handled in jurisdictions other than your own.
+
+The privacy practices of those services and applicable data protection requirements may differ between jurisdictions.
+
+17. Children's privacy
+----------------------
+
+SPIRAL BREATH+ is not directed at children under the age of 13.
+
+We do not knowingly collect personal information from children under 13.
+
+If you are a parent or guardian and believe a child has provided personal information through the application or our support services, please contact us so we can address the matter appropriately.
+
+18. Security
+------------
+
+SPIRAL BREATH+ uses the application storage and permission controls provided by iOS.
+
+Our local-first architecture reduces the need to transmit or centrally store personal practice information.
+
+However, no electronic storage or transmission method can be guaranteed to be completely secure.
+
+We encourage you to keep your device and application updated, use appropriate device security settings and exercise care when sharing personal information.
+
+19. Changes to this policy
+--------------------------
+
+We may update this Privacy Policy to reflect changes in application functionality, privacy practices, service providers or applicable requirements.
+
+When the policy changes, we will update the date at the top of this page.
+
+Where required, we will provide additional notice of material changes.
+
+The current version of this policy will remain available at:
+
+https://www.spiralbreath.app/privacy
+
+20. Contact
+-----------
+
+For privacy questions, concerns or requests, please contact:
+
+SPIRAL BREATH+
+
+Owned and operated by Trevor Millius.
+
+Email: support@spiralbreath.app
+
+Website: https://www.spiralbreath.app
+------------------------------------------------------------
+
+Breathe. Believe. Become.
+
+Your breath. Your intention. Your practice.

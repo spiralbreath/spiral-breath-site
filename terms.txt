@@ -17,7 +17,6 @@ Spiral Breath+ is a structured breathwork practice app that provides:
 - A Breath Map and archive of your practice history
 - Practice journeys (multi-day arcs)
 - A library of curated presets, with additional content available under the Spiral Breath+ subscription
-- Optional AI Reflection using your own Anthropic API key
 - QR-code exchange of breath exercises
 
 The App is available in two tiers — a free tier with a curated set of features and Spiral Breath+ ("Plus"), a paid subscription that unlocks the full feature set.
